@@ -2,7 +2,7 @@
 
 ## Setup Instructions
 
-1. **Clone the Repository**: Clone the repository to your local machine.
+1. **Clone the Repository**: Clone `git clone https://github.com/098ff/merge-3-col.git` the repository to your local machine.
 2. **Install Dependencies**: Run `npm install` to install the necessary dependencies.
 3. **Compile TypeScript**: Run `npm run build` to compile the TypeScript files.
 4. **Run the Code**: Execute `node dist/index.js` to complie JavaScript code using Node.js.
