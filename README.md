@@ -2,7 +2,7 @@
 
 ## Setup Instructions
 
-1. **Clone the Repository**: Clone `git clone https://github.com/098ff/merge-3-col.git` the repository to your local machine.
+1. **Clone the Repository**: Clone `git clone https://github.com/098ff/merge-3-col.git` and `cd merge-3-col` the repository to your local machine.
 2. **Install Dependencies**: Run `npm install` to install the necessary dependencies.
 3. **Compile TypeScript**: Run `npm run build` to compile the TypeScript files.
 4. **Run the Code**: Execute `node dist/index.js` to complie JavaScript code using Node.js.
@@ -83,12 +83,6 @@ Unit tests are located in `src/tests/merge.test.ts`.
 - Collection_2 not sorted ascending → Returns `[]`
 - Collection_3 not sorted descending → Returns `[]`
 
-### Run Tests
-```bash
-npm test                    # Run all tests
-npm test -- --coverage      # With coverage report
-```
-
 ## TypeScript Configuration
 
 The `tsconfig.json` is configured for strict type safety and Node.js compatibility:
@@ -109,3 +103,19 @@ The `tsconfig.json` is configured for strict type safety and Node.js compatibili
 **Testing Support:**
 - Jest type definitions included
 - Test files excluded from compilation
+
+## Dependencies
+
+### Development Dependencies
+
+All dependencies are development-only (Since our program is just simple logic without external lib):
+```json
+{
+  "typescript": "^5.9.3",      // TypeScript compiler
+  "jest": "^30.2.0",           // Testing framework
+  "ts-jest": "^29.4.5",        // TypeScript for Jest
+  "@types/node": "^24.7.2",    // Node.js type definitions
+  "@types/jest": "^30.0.0",    // Jest type definitions
+  "ts-node": "^10.9.2"         // TypeScript execution engine
+}
+```
